@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+output/customer_feedback.csv
+output/cleaned_feedback.csv
+output/*.csv
