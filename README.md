@@ -8,6 +8,12 @@ The system accepts customer feedback through a Flask API, stores the data in a C
 
 It also uses n8n to automate email notifications for urgent customer issues and generate weekly sentiment reports.
 
+## Project Demo
+
+Watch the complete project demonstration:
+
+[▶ Watch Customer Feedback AI Demo](https://drive.google.com/file/d/1lDNHtVDWded5O3-cS1euBEFRfgyycB8-/view?usp=drive_link)
+
 ## Key Features
 
 - **Real-Time Feedback Collection:** Accepts customer feedback through a Flask REST API.
